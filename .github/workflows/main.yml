@@ -1,13 +1,13 @@
 
 name: Deploy Static Website to S3
 
-on:
+'on':
   push:
     branches:
       - main
     paths:
       - 'project-static-website-cicd/**'
-      - '.github/workflows/main.yml'
+      - '.github/workflows/deploy-s3.yml'
 
   workflow_dispatch:
 
@@ -42,6 +42,7 @@ jobs:
           test -f project-static-website-cicd/index.html
           test -s project-static-website-cicd/index.html
 
+
   # Job 3: Deploy
   deploy:
     runs-on: ubuntu-latest
@@ -63,6 +64,7 @@ jobs:
             s3://${{ secrets.S3_BUCKET_NAME }} \
             --delete
 
+
   # Job 4: Deployment summary
   deployment-summary:
     runs-on: ubuntu-latest
@@ -79,5 +81,4 @@ jobs:
     needs: deployment-summary
     steps:
       - name: Notify team
-        run: |
-          echo "Team notified: deployment completed successfully."
+        run: 'echo "Team notified: deployment completed successfully."'
