@@ -1,0 +1,11 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    padding: 50px;
+}
+
+textarea {
+    width : 250px;
+    height : 100px;
+    padding: 10px;
+}

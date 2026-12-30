@@ -1,0 +1,18 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    padding: 50px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+}
+
+.content {
+    display: none;
+}
+
+#home {
+    display: block;
+}

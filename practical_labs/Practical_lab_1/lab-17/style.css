@@ -1,0 +1,9 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    padding: 50px;
+}
+
+select {
+    padding: 10px;
+}
